@@ -1,6 +1,6 @@
 # Predicción de readmisiones hospitalarias en pacientes diabéticos
 
-Trabajo en grupo de **Aprendizaje Automático** (CUNEF Universidad).
+Trabajo de **Aprendizaje Automático** 
 
 ## Pregunta
 
